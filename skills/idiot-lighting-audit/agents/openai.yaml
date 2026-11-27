@@ -1,0 +1,3 @@
+interface:
+  display_name: "IdiotLightingAudit"
+  short_description: "Measure a scene against a reference and diagnose lighting gaps"

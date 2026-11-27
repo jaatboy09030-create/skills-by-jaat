@@ -1,0 +1,3 @@
+interface:
+  display_name: "IdiotLightingManager"
+  short_description: "Execute a lighting plan in a measured critique loop until it matches"
